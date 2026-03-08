@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+backend/venv/
+
+# Node / Next
+frontend/node_modules/
+frontend/.next/
+
+# OS / editor
+.DS_Store
